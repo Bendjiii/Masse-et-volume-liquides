@@ -1,0 +1,6 @@
+{
+  "name": "Labo Masse & Volume",
+  "description": "Simulation interactive de laboratoire pour mesurer la masse et le volume de différents liquides (eau, huile, éthanol, glycérine) avec une balance tarable et une éprouvette graduée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
